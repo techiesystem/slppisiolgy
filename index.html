@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sleep Physiology & Sex Differences | CBME-Aligned Learning</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-blue: #1a237e;
+            --secondary-blue: #283593;
+            --accent-teal: #00695c;
+            --accent-orange: #ff8a65;
+            --light-bg: #f5f7fa;
+            --text-dark: #263238;
+            --text-light: #eceff1;
+            --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            padding-bottom: 2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            color: white;
+            padding: 2rem 0;
+            border-bottom: 5px solid var(--accent-teal);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 1rem;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .logo-icon {
+            font-size: 2.5rem;
+            color: var(--accent-orange);
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .cbme-badge {
+            display: inline-block;
+            background-color: var(--accent-teal);
+            color: white;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+            font-weight: 600;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: white;
+            box-shadow: var(--card-shadow);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.8rem 0;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--primary-blue);
+            font-weight: 600;
+            font-size: 1rem;
+            transition: var(--transition);
+            padding: 0.5rem 0;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-teal);
+        }
+
+        .nav-links a.active {
+            color: var(--accent-teal);
+        }
+
+        .nav-links a.active::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background-color: var(--accent-teal);
+        }
+
+        .mobile-toggle {
+            display: none;
+            font-size: 1.5rem;
+            color: var(--primary-blue);
+            cursor: pointer;
+        }
+
+        /* Main Content */
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 300px;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        /* Competencies Section */
+        .competencies {
+            background-color: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: var(--card-shadow);
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            color: var(--primary-blue);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--accent-teal);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .section-title i {
+            color: var(--accent-teal);
+        }
+
+        .competency-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1rem;
+        }
+
+        .competency-card {
+            background-color: #f1f8ff;
+            border-left: 4px solid var(--secondary-blue);
+            padding: 1rem;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .competency-card h3 {
+            color: var(--primary-blue);
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .competency-card p {
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        .integration-level {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .integration-tag {
+            background-color: #e8f5e9;
+            color: var(--accent-teal);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* Learning Objectives */
+        .objectives-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .objectives-table th, .objectives-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .objectives-table th {
+            background-color: var(--primary-blue);
+            color: white;
+        }
+
+        .objectives-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .bloom-tag {
+            display: inline-block;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: white;
+        }
+
+        .bloom-understand {
+            background-color: #2196f3;
+        }
+
+        .bloom-apply {
+            background-color: #4caf50;
+        }
+
+        .bloom-analyze {
+            background-color: #ff9800;
+        }
+
+        /* Sections */
+        .content-sections {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .section-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: var(--card-shadow);
+            transition: var(--transition);
+        }
+
+        .section-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-number {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: var(--primary-blue);
+            color: white;
+            border-radius: 50%;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .key-points {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .key-point {
+            background-color: #f1f8ff;
+            padding: 1rem;
+            border-radius: 8px;
+            flex: 1;
+            min-width: 200px;
+            border-left: 3px solid var(--accent-teal);
+        }
+
+        /* Case Vignettes */
+        .case-vignette {
+            background-color: #f9f9f9;
+            border-left: 5px solid var(--accent-orange);
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .case-header {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--accent-orange);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .question {
+            background-color: #e3f2fd;
+            padding: 1rem;
+            border-radius: 6px;
+            margin: 1rem 0;
+            font-weight: 600;
+            color: var(--primary-blue);
+        }
+
+        .answer {
+            background-color: #e8f5e9;
+            padding: 1rem;
+            border-radius: 6px;
+            margin: 1rem 0;
+            border-left: 4px solid #4caf50;
+        }
+
+        .cbme-mapping {
+            background-color: #fff3e0;
+            padding: 0.8rem;
+            border-radius: 6px;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: #5d4037;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .sidebar-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: var(--card-shadow);
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+
+        .comparison-table th, .comparison-table td {
+            padding: 0.8rem;
+            text-align: left;
+            border: 1px solid #e0e0e0;
+        }
+
+        .comparison-table th {
+            background-color: var(--primary-blue);
+            color: white;
+        }
+
+        .comparison-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .physiological {
+            color: #2e7d32;
+            font-weight: 600;
+        }
+
+        .pathological {
+            color: #c62828;
+            font-weight: 600;
+        }
+
+        .highlight-box {
+            background-color: #fff8e1;
+            border-left: 5px solid #ffb300;
+            padding: 1rem;
+            margin: 1rem 0;
+        }
+
+        /* Assessment Section */
+        .assessment-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .assessment-card {
+            background-color: #f1f8ff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .assessment-icon {
+            font-size: 2rem;
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+        }
+
+        /* Final Takeaway */
+        .takeaway {
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            margin-top: 2rem;
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #ddd;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .mobile-toggle {
+                display: block;
+            }
+            
+            .nav-container {
+                justify-content: space-between;
+            }
+            
+            .mobile-nav {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+                z-index: 99;
+            }
+            
+            .mobile-nav.active {
+                display: flex;
+            }
+            
+            .mobile-nav a {
+                padding: 1rem;
+                border-bottom: 1px solid #eee;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .competency-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            .header-content {
+                padding: 0 1rem;
+            }
+            
+            .assessment-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .integration-level {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <i class="fas fa-brain logo-icon"></i>
+                    <h1>Sex-Related Differences in Sleep Physiology</h1>
+                </div>
+                <p class="subtitle">Posture, Orofacial Relaxation, and Snoring - Aligned with Indian MBBS CBME Curriculum</p>
+                <span class="cbme-badge">NMC Competency-Based Medical Education</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-container">
+            <div class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#overview" class="active">Overview</a></li>
+                <li><a href="#competencies">CBME Competencies</a></li>
+                <li><a href="#objectives">Learning Objectives</a></li>
+                <li><a href="#sections">Content Sections</a></li>
+                <li><a href="#comparison">Normal vs Pathological</a></li>
+                <li><a href="#assessment">Assessment</a></li>
+            </ul>
+        </div>
+        <div class="mobile-nav" id="mobileNav">
+            <a href="#overview">Overview</a>
+            <a href="#competencies">CBME Competencies</a>
+            <a href="#objectives">Learning Objectives</a>
+            <a href="#sections">Content Sections</a>
+            <a href="#comparison">Normal vs Pathological</a>
+            <a href="#assessment">Assessment</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Competencies Section -->
+        <section id="competencies" class="competencies">
+            <h2 class="section-title"><i class="fas fa-graduation-cap"></i> Relevant CBME Competencies (India – NMC)</h2>
+            <div class="competency-grid">
+                <div class="competency-card">
+                    <h3>Physiology</h3>
+                    <p><strong>PY2.7:</strong> Describe regulation of sleep and wakefulness</p>
+                    <p><strong>PY2.8:</strong> Explain physiological changes during sleep</p>
+                    <p><strong>PY1.11:</strong> Describe thermoregulation mechanisms</p>
+                    <p><strong>PY1.12:</strong> Explain autonomic nervous system functions</p>
+                </div>
+                <div class="competency-card">
+                    <h3>ENT</h3>
+                    <p><strong>EN4.6:</strong> Describe causes and evaluation of snoring and sleep-disordered breathing</p>
+                </div>
+                <div class="competency-card">
+                    <h3>Medicine</h3>
+                    <p><strong>IM4.11:</strong> Recognize and evaluate obstructive sleep apnea</p>
+                    <p><strong>IM1.3:</strong> Apply physiology to clinical problem-solving</p>
+                </div>
+            </div>
+            <div class="integration-level">
+                <div class="integration-tag">
+                    <i class="fas fa-arrows-alt-h"></i> Horizontal Integration: Physiology ↔ ENT
+                </div>
+                <div class="integration-tag">
+                    <i class="fas fa-arrows-alt-v"></i> Vertical Integration: Physiology → Medicine
+                </div>
+            </div>
+        </section>
+
+        <div class="main-content">
+            <!-- Main Content Sections -->
+            <div class="content-sections">
+                <!-- Learning Objectives -->
+                <section id="objectives" class="section-card">
+                    <h2 class="section-title"><i class="fas fa-bullseye"></i> Learning Objectives (CBME-Mapped)</h2>
+                    <p>At the end of the session, the learner will be able to:</p>
+                    <table class="objectives-table">
+                        <thead>
+                            <tr>
+                                <th>Objective</th>
+                                <th>Bloom's Level</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Explain posture changes during sleep</td>
+                                <td><span class="bloom-tag bloom-understand">Understand</span></td>
+                            </tr>
+                            <tr>
+                                <td>Describe mechanisms of snoring</td>
+                                <td><span class="bloom-tag bloom-understand">Understand</span></td>
+                            </tr>
+                            <tr>
+                                <td>Apply physiology to clinical cases</td>
+                                <td><span class="bloom-tag bloom-apply">Apply</span></td>
+                            </tr>
+                            <tr>
+                                <td>Differentiate normal vs pathological sleep</td>
+                                <td><span class="bloom-tag bloom-analyze">Analyze</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <!-- Section 1: Overview of Sleep Physiology -->
+                <section id="overview" class="section-card">
+                    <div class="card-header">
+                        <div class="section-number">1</div>
+                        <h2>Overview of Sleep Physiology (Revision Anchor)</h2>
+                    </div>
+                    <div class="key-points">
+                        <div class="key-point">
+                            <h4><i class="fas fa-bed"></i> REM Sleep</h4>
+                            <p>Muscle atonia (paralysis) except for diaphragm and eye muscles</p>
+                        </div>
+                        <div class="key-point">
+                            <h4><i class="fas fa-moon"></i> NREM Sleep</h4>
+                            <p>Reduced but not absent muscle tone</p>
+                        </div>
+                        <div class="key-point">
+                            <h4><i class="fas fa-heartbeat"></i> Autonomic Shift</h4>
+                            <p>Parasympathetic dominance during sleep</p>
+                        </div>
+                        <div class="key-point">
+                            <h4><i class="fas fa-brain"></i> Sensory Processing</h4>
+                            <p>Thalamic sensory gating blocks external stimuli</p>
+                        </div>
+                    </div>
+                    <div class="highlight-box">
+                        <strong>📌 Exam Note:</strong> Most sleep-related clinical signs arise from normal physiology exaggerated by anatomy or hormones
+                    </div>
+
+                    <!-- Case Vignette 1 -->
+                    <div class="case-vignette">
+                        <div class="case-header">
+                            <i class="fas fa-stethoscope"></i> Clinical Case Vignette 1 (Physiology – Sleep Posture)
+                        </div>
+                        <p><strong>Case:</strong> A 28-year-old male medical intern is observed by his roommate sleeping supine with legs widely abducted. There is no history of pain, trauma, or neurological illness.</p>
+                        <div class="question">
+                            <i class="fas fa-question-circle"></i> Is this posture pathological? Explain physiologically.
+                        </div>
+                        <div class="answer">
+                            <p><strong>Answer (Model):</strong></p>
+                            <ul>
+                                <li>REM sleep causes loss of postural muscle tone</li>
+                                <li>Gravity determines limb position</li>
+                                <li>Limb abduction increases heat dissipation</li>
+                                <li>Represents normal sleep physiology</li>
+                            </ul>
+                        </div>
+                        <div class="cbme-mapping">
+                            <strong>📌 CBME Mapping:</strong> PY2.8, PY1.11 | <strong>📌 Exam Pattern:</strong> Short answer / Viva
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 2: Thermoregulation and Limb Abduction -->
+                <section class="section-card">
+                    <div class="card-header">
+                        <div class="section-number">2</div>
+                        <h2>Thermoregulation and Limb Abduction</h2>
+                    </div>
+                    <div class="key-points">
+                        <div class="key-point">
+                            <h4><i class="fas fa-fire"></i> Heat Production</h4>
+                            <p>Higher muscle mass → higher heat production</p>
+                        </div>
+                        <div class="key-point">
+                            <h4><i class="fas fa-thermometer-half"></i> Sleep Onset</h4>
+                            <p>Requires heat loss via peripheral vasodilation</p>
+                        </div>
+                        <div class="key-point">
+                            <h4><i class="fas fa-expand-alt"></i> Surface Area</h4>
+                            <p>Limb abduction increases surface area for heat loss</p>
+                        </div>
+                        <div class="key-point">
+                            <h4><i class="fas fa-tint"></i> Vascular Mechanism</h4>
+                            <p>Femoral vessels facilitate heat exchange</p>
+                        </div>
+                    </div>
+                    <div class="highlight-box">
+                        <strong>📌 Clinical Correlation:</strong> Seen in fever, hyperthyroidism, and infants
+                    </div>
+
+                    <!-- Case Vignette 2 -->
+                    <div class="case-vignette">
+                        <div class="case-header">
+                            <i class="fas fa-thermometer-full"></i> Clinical Case Vignette 2 (Thermoregulation)
+                        </div>
+                        <p><strong>Case:</strong> A 35-year-old male with mild viral fever sleeps with limbs spread and minimal clothing despite a cool environment.</p>
+                        <div class="question">
+                            <i class="fas fa-question-circle"></i> Explain the physiological basis.
+                        </div>
+                        <div class="answer">
+                            <p><strong>Answer:</strong></p>
+                            <ul>
+                                <li>Fever increases metabolic heat production</li>
+                                <li>Body adopts postures to increase heat loss</li>
+                                <li>Limb abduction is an involuntary thermoregulatory response</li>
+                                <li>Increased surface area facilitates heat dissipation</li>
+                            </ul>
+                        </div>
+                        <div class="cbme-mapping">
+                            <strong>📌 CBME Mapping:</strong> PY1.11 | <strong>📌 Exam Pattern:</strong> Applied physiology
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 3: Orofacial Muscle Relaxation -->
+                <section class="section-card">
+                    <div class="card-header">
+                        <div class="section-number">3</div>
+                        <h2>Orofacial Muscle Relaxation and Mouth Opening</h2>
+                    </div>
+                    <div class="key-points">
+                        <div class="key-point">
+                            <h4><i class="fas fa-teeth"></i> Masseter Tone</h4>
+                            <p>Reduced masseter tone during sleep</p>
+                        </div>
+                        <div class="key-point">
+                            <h4><i class="fas fa-balance-scale"></i> Autonomic Shift</h4>
+                            <p>Parasympathetic dominance during sleep</p>
+                        </div>
+                        <div class="key-point">
+                            <h4><i class="fas fa-weight-hanging"></i> Gravity Effect</h4>
+                            <p>Mandible falls due to gravity when muscles relax</p>
+                        </div>
+                        <div class="key-point">
+                            <h4><i class="fas fa-door-open"></i> Mouth Opening</h4>
+                            <p>Mouth opening is passive, not active</p>
+                        </div>
+                    </div>
+
+                    <!-- Case Vignette 3 -->
+                    <div class="case-vignette">
+                        <div class="case-header">
+                            <i class="fas fa-tooth"></i> Clinical Case Vignette 3 (Orofacial Physiology)
+                        </div>
+                        <p><strong>Case:</strong> A mother reports that her 10-year-old son sleeps with his mouth open but has no nasal obstruction.</p>
+                        <div class="question">
+                            <i class="fas fa-question-circle"></i> Explain the physiological cause.
+                        </div>
+                        <div class="answer">
+                            <p><strong>Answer:</strong></p>
+                            <ul>
+                                <li>Sleep reduces jaw muscle tone (masseter, temporalis)</li>
+                                <li>Parasympathetic dominance promotes muscle relaxation</li>
+                                <li>Mandibular relaxation causes passive mouth opening</li>
+                                <li>This is physiological unless associated with daytime symptoms</li>
+                            </ul>
+                        </div>
+                        <div class="cbme-mapping">
+                            <strong>📌 CBME Mapping:</strong> PY2.8 | <strong>📌 ENT Link:</strong> EN4.6
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 4: Upper Airway Resistance and Snoring -->
+                <section class="section-card">
+                    <div class="card-header">
+                        <div class="section-number">4</div>
+                        <h2>Upper Airway Resistance and Snoring</h2>
+                    </div>
+                    <div class="key-points">
+                        <div class="key-point">
+                            <h4><i class="fas fa-universal-access"></i> Muscle Relaxation</h4>
+                            <p>Pharyngeal and palatal muscles lose tone</p>
+                        </div>
+                        <div class="key-point">
+                            <h4><i class="fas fa-compress-alt"></i> Airway Narrowing</h4>
+                            <p>Reduced lumen increases resistance</p>
+                        </div>
+                        <div class="key-point">
+                            <h4><i class="fas fa-wind"></i> Turbulent Airflow</h4>
+                            <p>Increased velocity creates turbulence</p>
+                        </div>
+                        <div class="key-point">
+                            <h4><i class="fas fa-volume-up"></i> Tissue Vibration</h4>
+                            <p>Soft tissues (uvula, soft palate) vibrate</p>
+                        </div>
+                    </div>
+
+                    <!-- Case Vignette 4 -->
+                    <div class="case-vignette">
+                        <div class="case-header">
+                            <i class="fas fa-volume-up"></i> Clinical Case Vignette 4 (Snoring – Normal vs Pathological)
+                        </div>
+                        <p><strong>Case:</strong> A 42-year-old male snores loudly but has no daytime sleepiness, morning headache, or witnessed apneas.</p>
+                        <div class="question">
+                            <i class="fas fa-question-circle"></i> Is this pathological? Justify.
+                        </div>
+                        <div class="answer">
+                            <p><strong>Answer:</strong></p>
+                            <ul>
+                                <li>Occasional snoring is physiological, especially in REM sleep</li>
+                                <li>Absence of daytime symptoms suggests no significant sleep disruption</li>
+                                <li>No evidence of sleep apnea (apneas, hypopneas)</li>
+                                <li>Considered primary snoring, not obstructive sleep apnea</li>
+                            </ul>
+                        </div>
+                        <div class="cbme-mapping">
+                            <strong>📌 CBME Mapping:</strong> IM4.11 | <strong>📌 Exam Pattern:</strong> Long answer / Case discussion
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 5: Why Snoring Is More Common in Males -->
+                <section class="section-card">
+                    <div class="card-header">
+                        <div class="section-number">5</div>
+                        <h2>Why Snoring Is More Common in Males</h2>
+                    </div>
+                    <div class="key-points">
+                        <div class="key-point">
+                            <h4><i class="fas fa-hormone"></i> Hormonal Influence</h4>
+                            <p>Testosterone reduces airway muscle tone</p>
+                        </div>
+                        <div class="key-point">
+                            <h4><i class="fas fa-weight"></i> Fat Distribution</h4>
+                            <p>Central (android) fat deposition in males</p>
+                        </div>
+                        <div class="key-point">
+                            <h4><i class="fas fa-ruler-combined"></i> Neck Anatomy</h4>
+                            <p>Larger neck circumference in males</p>
+                        </div>
+                        <div class="key-point">
+                            <h4><i class="fas fa-lungs"></i> Airway Collapsibility</h4>
+                            <p>Increased pharyngeal collapsibility</p>
+                        </div>
+                    </div>
+                    <div class="highlight-box">
+                        <strong>📌 High-Yield Point:</strong> Male predominance in OSA is physiological + anatomical
+                    </div>
+
+                    <!-- Case Vignette 5 -->
+                    <div class="case-vignette">
+                        <div class="case-header">
+                            <i class="fas fa-male"></i> Clinical Case Vignette 5 (OSA Risk Assessment)
+                        </div>
+                        <p><strong>Case:</strong> A 50-year-old obese male presents with loud snoring, excessive daytime sleepiness, and morning headaches.</p>
+                        <div class="question">
+                            <i class="fas fa-question-circle"></i> What is the likely diagnosis? What physiological mechanisms predispose him?
+                        </div>
+                        <div class="answer">
+                            <p><strong>Answers:</strong></p>
+                            <ol>
+                                <li><strong>Diagnosis:</strong> Obstructive Sleep Apnea (OSA)</li>
+                                <li><strong>Predisposing Mechanisms:</strong>
+                                    <ul>
+                                        <li>Reduced airway muscle tone due to male hormones</li>
+                                        <li>Increased pharyngeal fat deposition</li>
+                                        <li>REM sleep muscle atonia exacerbating collapse</li>
+                                        <li>Central obesity reducing lung volumes</li>
+                                    </ul>
+                                </li>
+                            </ol>
+                        </div>
+                        <div class="cbme-mapping">
+                            <strong>📌 CBME Mapping:</strong> IM4.11 | <strong>📌 Exam Pattern:</strong> Case-based SAQ / Viva
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 6: Sensory Gating -->
+                <section class="section-card">
+                    <div class="card-header">
+                        <div class="section-number">6</div>
+                        <h2>Sensory Gating and Loss of Awareness</h2>
+                    </div>
+                    <div class="key-points">
+                        <div class="key-point">
+                            <h4><i class="fas fa-brain"></i> Thalamic Function</h4>
+                            <p>Thalamus blocks sensory input during sleep</p>
+                        </div>
+                        <div class="key-point">
+                            <h4><i class="fas fa-tshirt"></i> Clothing Displacement</h4>
+                            <p>No perception of clothing displacement</p>
+                        </div>
+                        <div class="key-point">
+                            <h4><i class="fas fa-bed"></i> Posture Correction</h4>
+                            <p>No voluntary posture correction during sleep</p>
+                        </div>
+                        <div class="key-point">
+                            <h4><i class="fas fa-bell"></i> Arousal Threshold</h4>
+                            <p>Different thresholds for different stimuli</p>
+                        </div>
+                    </div>
+
+                    <!-- Case Vignette 6 -->
+                    <div class="case-vignette">
+                        <div class="case-header">
+                            <i class="fas fa-brain"></i> Clinical Case Vignette 6 (Neurophysiology)
+                        </div>
+                        <p><strong>Case:</strong> A patient reports that he does not feel his blanket slipping during sleep but wakes immediately to loud noise.</p>
+                        <div class="question">
+                            <i class="fas fa-question-circle"></i> Explain the neurophysiological basis.
+                        </div>
+                        <div class="answer">
+                            <p><strong>Answer:</strong></p>
+                            <ul>
+                                <li>Thalamic sensory gating suppresses tactile input during sleep</li>
+                                <li>Auditory stimuli have lower arousal threshold (protective)</li>
+                                <li>Different sensory modalities have different gate control</li>
+                                <li>This is a normal protective physiological mechanism</li>
+                            </ul>
+                        </div>
+                        <div class="cbme-mapping">
+                            <strong>📌 CBME Mapping:</strong> PY2.7 | <strong>📌 Exam Pattern:</strong> Neurophysiology SAQ
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="sidebar">
+                <!-- Normal vs Pathological Table -->
+                <section id="comparison" class="sidebar-card">
+                    <h3 class="section-title"><i class="fas fa-clipboard-check"></i> Normal vs Pathological Examination Table</h3>
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>Physiological</th>
+                                <th>Pathological</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Snoring</strong></td>
+                                <td class="physiological">Occasional, soft</td>
+                                <td class="pathological">Loud, habitual</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Mouth Breathing</strong></td>
+                                <td class="physiological">Intermittent</td>
+                                <td class="pathological">Persistent</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Sleep Posture</strong></td>
+                                <td class="physiological">Variable, changes</td>
+                                <td class="pathological">Fixed, rigid</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Daytime Sleepiness</strong></td>
+                                <td class="physiological">Absent</td>
+                                <td class="pathological">Present (EDS)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Morning Symptoms</strong></td>
+                                <td class="physiological">Refreshed</td>
+                                <td class="pathological">Headache, dry mouth</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Oxygen Saturation</strong></td>
+                                <td class="physiological">Normal (>94%)</td>
+                                <td class="pathological">Dips (<90%)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="highlight-box">
+                        <strong>📌 Must Mention in Exams:</strong> Distinguish based on frequency, severity, and associated symptoms
+                    </div>
+                </section>
+
+                <!-- Final Takeaway -->
+                <section class="sidebar-card takeaway">
+                    <h3><i class="fas fa-lightbulb"></i> Final Takeaway (CBME-Aligned)</h3>
+                    <p>Sleep-related behaviors reflect normal physiological suppression of voluntary control and autonomic dominance, not behavioral negligence. Understanding these mechanisms is crucial for differentiating normal physiology from pathological sleep disorders.</p>
+                </section>
+
+                <!-- Assessment Suggestions -->
+                <section id="assessment" class="sidebar-card">
+                    <h3 class="section-title"><i class="fas fa-clipboard-list"></i> Assessment Suggestions (CBME)</h3>
+                    <div class="assessment-grid">
+                        <div class="assessment-card">
+                            <div class="assessment-icon">
+                                <i class="fas fa-edit"></i>
+                            </div>
+                            <h4>Formative</h4>
+                            <p>MCQs, Case-based discussion, Spotting</p>
+                        </div>
+                        <div class="assessment-card">
+                            <div class="assessment-icon">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                            <h4>Summative</h4>
+                            <p>Long answer, SAQ, Viva voce</p>
+                        </div>
+                    </div>
+                    <div class="highlight-box">
+                        <strong>High-Yield Topics:</strong>
+                        <ul>
+                            <li>Snoring mechanism (LAQ)</li>
+                            <li>REM sleep atonia (SAQ)</li>
+                            <li>Normal vs pathological sleep (Viva)</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="container">
+        <p>Designed for Indian MBBS CBME Curriculum | NMC Competency-Based Medical Education</p>
+        <p>© 2023 Sleep Physiology Education Module | Integration: Physiology, ENT, Medicine</p>
+    </footer>
+
+    <script>
+        // Mobile navigation toggle
+        document.getElementById('mobileToggle').addEventListener('click', function() {
+            const mobileNav = document.getElementById('mobileNav');
+            mobileNav.classList.toggle('active');
+            
+            // Change icon
+            const icon = this.querySelector('i');
+            if (icon.classList.contains('fa-bars')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    // Close mobile menu if open
+                    const mobileNav = document.getElementById('mobileNav');
+                    const toggleIcon = document.querySelector('#mobileToggle i');
+                    if(mobileNav.classList.contains('active')) {
+                        mobileNav.classList.remove('active');
+                        toggleIcon.classList.remove('fa-times');
+                        toggleIcon.classList.add('fa-bars');
+                    }
+                    
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Highlight active section in navigation
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-links a, .mobile-nav a');
+            
+            let currentSectionId = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                const sectionHeight = section.clientHeight;
+                if(window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+                    currentSectionId = '#' + section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if(link.getAttribute('href') === currentSectionId) {
+                    link.classList.add('active');
+                }
+            });
+        });
+        
+        // Add interactivity to case vignettes
+        document.querySelectorAll('.question').forEach(question => {
+            question.addEventListener('click', function() {
+                const answer = this.nextElementSibling;
+                if(answer && answer.classList.contains('answer')) {
+                    answer.style.display = answer.style.display === 'none' ? 'block' : 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
